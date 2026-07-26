@@ -1,2 +1,2 @@
-!#bin/bash
-echo "message"
+#!/bin/sh
+echo "hello WOrld"
